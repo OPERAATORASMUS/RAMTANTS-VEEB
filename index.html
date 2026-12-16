@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0d11">
+    <meta name="description" content="RaM Tants 15 fotogalerii. Vaata ja laadi alla ürituse ning läbimängu pildid.">
+    <title>RaM Tants 15 — fotogalerii</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="photos.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="RaM Tants 15 avalehele">
+        <img src="assets/ramtants-logo.png" alt="RaM Tants 15" class="brand-logo">
+      </a>
+      <span class="top-date">5. detsember 2026 <i></i> Rocca al Mare Kool</span>
+      <a class="top-link" href="https://www.instagram.com/ounapuu.visuals/" target="_blank" rel="noreferrer">@ounapuu.visuals <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="gallery-section" aria-label="RaM Tants 15 fotogalerii">
+        <div class="gallery-controls">
+          <div class="album-tabs" role="tablist" aria-label="Vali pildialbum">
+            <button class="album-tab is-active" id="tab-event" type="button" role="tab" aria-selected="true" aria-controls="photo-grid" data-album="urituse">
+              Üritus <span class="tab-count" data-count="urituse">—</span>
+            </button>
+            <button class="album-tab" id="tab-rehearsal" type="button" role="tab" aria-selected="false" aria-controls="photo-grid" data-album="labimangu" tabindex="-1">
+              Läbimäng <span class="tab-count" data-count="labimangu">—</span>
+            </button>
+          </div>
+          <p class="photo-total" id="photo-total" aria-live="polite"></p>
+        </div>
+
+        <div id="photo-grid" class="photo-grid" role="tabpanel" aria-labelledby="tab-event"></div>
+        <noscript><p class="noscript">Galerii vaatamiseks lülita brauseris JavaScript sisse.</p></noscript>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer-label">TÄNAME</span>
+      <p><a href="https://www.instagram.com/ounapuu.visuals/" target="_blank" rel="noreferrer">Joosep Õunpuu <span aria-hidden="true">↗</span></a></p>
+      <a class="footer-top" href="#top">Tagasi üles ↑</a>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Foto suurvaade">
+      <button class="lightbox-close" type="button" aria-label="Sulge suurvaade">×</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Eelmine foto">←</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" alt="">
+        <figcaption class="lightbox-caption">
+          <span id="lightbox-counter"></span>
+          <a id="lightbox-download" class="download-button" download aria-label="Laadi foto alla">
+            <span class="download-icon" aria-hidden="true">↓</span><span>Laadi alla</span>
+          </a>
+        </figcaption>
+      </figure>
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="Järgmine foto">→</button>
+    </dialog>
+
+  </body>
+</html>
