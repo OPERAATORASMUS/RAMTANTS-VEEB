@@ -34,6 +34,9 @@ a { color: inherit; }
 .album-tab:hover { color: var(--paper); background: rgba(255,255,255,.07); }
 .album-tab.is-active { border-color: rgba(255,255,255,.2); background: linear-gradient(140deg, rgba(255,255,255,.19), rgba(255,255,255,.08)); color: var(--paper); box-shadow: 0 3px 13px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.23), 0 0 14px rgba(231,209,139,.08); }
 .tab-count { color: var(--accent); font-size: 9px; }
+.videos-link { display: inline-flex; align-items: center; gap: 7px; padding: 9px 13px; border: 1px solid rgba(255,255,255,.17); border-radius: 999px; background: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.045)); color: var(--paper); font-size: 9px; text-decoration: none; -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%); box-shadow: 0 5px 16px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.16); transition: background .2s, box-shadow .2s; }
+.videos-link span { color: var(--accent); }
+.videos-link:hover { background: var(--glass-hover); box-shadow: 0 0 20px rgba(231,209,139,.12), inset 0 1px 0 rgba(255,255,255,.2); }
 .photo-total { margin: 0 10px 0 2px; color: rgba(245,246,247,.63); font-size: 9px; white-space: nowrap; }
 
 .photo-grid { display: block; width: 100%; overflow: hidden; background: var(--canvas); }
@@ -84,7 +87,9 @@ a { color: inherit; }
   .gallery-controls { top: 69px; margin-bottom: 8px; padding: 5px; gap: 7px; }
   .album-tabs { gap: 2px; }
   .album-tab { gap: 6px; padding: 8px 10px; font-size: 9px; }
-  .tab-count, .photo-total { font-size: 8px; }
+  .videos-link { padding: 8px 10px; font-size: 8px; }
+  .tab-count { font-size: 8px; }
+  .photo-total { display: none; }
   .photo-total { margin-right: 7px; }
   .footer { min-height: 58px; margin: 8px 6px 6px; padding: 10px 12px; border-radius: 16px; }
   .footer p { font-size: 8px; }
